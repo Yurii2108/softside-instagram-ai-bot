@@ -1,0 +1,29 @@
+# Copy this file to .dev.vars for local development.
+# Never commit .dev.vars or paste these values into chat.
+
+META_VERIFY_TOKEN=replace-with-a-long-random-string
+META_APP_SECRET=replace-with-meta-app-secret
+META_ACCESS_TOKEN=replace-with-instagram-access-token
+META_SENDER_ID=replace-with-instagram-professional-account-id
+
+# rules | openai | gemini
+AI_PROVIDER=rules
+
+# Add only the key for the selected provider.
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-5-mini
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-2.5-flash
+
+# Optional: published Google Sheet CSV or another public HTTPS CSV.
+CATALOG_CSV_URL=
+
+# Optional manager alerts in Telegram.
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=
+
+# Protects POST /simulate.
+SIMULATOR_TOKEN=replace-with-another-long-random-string
+
+# Used on privacy and data-deletion pages.
+PRIVACY_CONTACT=

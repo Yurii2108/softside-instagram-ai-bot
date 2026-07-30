@@ -1,0 +1,14 @@
+[
+  {
+    "sku": "DEMO-001",
+    "name": "Приклад товару — замініть перед запуском",
+    "category": "demo",
+    "price_uah": null,
+    "sizes": [],
+    "colors": [],
+    "stock_status": "unknown",
+    "description": "Цей запис не показується клієнтам, бо active=false.",
+    "url": "",
+    "active": false
+  }
+]
